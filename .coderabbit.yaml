@@ -38,7 +38,10 @@ reviews:
     ignore_title_keywords:
       - "WIP"
     # Dependency bumps are gated by CI and auto-merged; a review adds noise.
-    # `@coderabbitai review` on one of these PRs still forces a review.
+    # `@coderabbitai review` does NOT force a review on these PRs: CodeRabbit
+    # answers that the bot has no assigned review seat (seen on
+    # skillsgateway/skillsgateway#1066, 2026-12-20). Reviewing one needs an org
+    # admin to assign that bot a seat in CodeRabbit's settings.
     ignore_usernames:
       - "renovate[bot]"
       - "dependabot[bot]"
